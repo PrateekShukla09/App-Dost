@@ -2,7 +2,12 @@ import type { Config } from "tailwindcss";
 
 export default {
   darkMode: ["class"],
-  content: ["./pages/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}", "./app/**/*.{ts,tsx}", "./src/**/*.{ts,tsx}"],
+  content: [
+    "./pages/**/*.{js,jsx,ts,tsx}",
+    "./components/**/*.{js,jsx,ts,tsx}",
+    "./app/**/*.{js,jsx,ts,tsx}",
+    "./src/**/*.{js,jsx,ts,tsx}"
+  ],
   prefix: "",
   theme: {
     container: {
@@ -109,10 +114,11 @@ export default {
         "scale-in": "scale-in 0.4s ease-out",
       },
       backgroundImage: {
-        "gradient-hero": "var(--gradient-hero)",
-        "gradient-card": "var(--gradient-card)",
-        "gradient-accent": "var(--gradient-accent)",
-        "gradient-pink": "var(--gradient-pink)",
+        "gradient-primary": "linear-gradient(135deg, #6366F1 0%, #8B5CF6 50%, #EC4899 100%)",
+        "gradient-hero": "linear-gradient(135deg, #6366F1 0%, #8B5CF6 100%)",
+        "gradient-card": "linear-gradient(135deg, #6366F1 0%, #8B5CF6 100%)",
+        "gradient-accent": "linear-gradient(135deg, #06B6D4 0%, #6366F1 100%)",
+        "gradient-pink": "linear-gradient(135deg, #EC4899 0%, #8B5CF6 100%)",
       },
       boxShadow: {
         "float": "var(--shadow-float)",
