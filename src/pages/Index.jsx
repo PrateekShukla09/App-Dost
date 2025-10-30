@@ -8,12 +8,12 @@ import Projects from "@/components/Projects";
 import Innovation from "@/components/Innovation";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
-import { useEffect } from "react";
+import React, { useEffect } from "react";
 import AOS from "aos";
 import "aos/dist/aos.css";
 
 const Index = () => {
-  useEffect(() => {
+  React.useEffect(() => {
     AOS.init({
       duration: 1000,
       once: true,

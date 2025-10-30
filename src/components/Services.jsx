@@ -1,9 +1,9 @@
 import { Smartphone, Globe, Palette, Database, Cloud, Shield } from "lucide-react";
 import { motion, useInView } from "framer-motion";
-import { useRef } from "react";
+import React, { useRef } from "react";
 
 const ServiceCard = ({ service, index }) => {
-  const ref = useRef(null);
+  const ref = React.useRef(null);
   const isInView = useInView(ref, { once: true });
 
   return (

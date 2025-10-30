@@ -1,7 +1,7 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Laptop, Smartphone, Zap } from "lucide-react";
-import { useEffect } from "react";
+import React from "react";
 
 const Hero = () => {
   const { scrollY } = useScroll();

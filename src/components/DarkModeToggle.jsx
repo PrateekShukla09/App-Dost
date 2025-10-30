@@ -1,11 +1,11 @@
 import { Moon, Sun } from "lucide-react";
-import { useEffect, useState } from "react";
+import React, { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 
 const DarkModeToggle = () => {
-  const [theme, setTheme] = useState("light");
+  const [theme, setTheme] = React.useState("light");
 
-  useEffect(() => {
+  React.useEffect(() => {
     const savedTheme = localStorage.getItem("theme") || "light";
     setTheme(savedTheme);
     document.documentElement.classList.toggle("dark", savedTheme === "dark");
