@@ -7,11 +7,13 @@ import Process from "@/components/Process";
 import Projects from "@/components/Projects";
 import Innovation from "@/components/Innovation";
 import Footer from "@/components/Footer";
+import WhatsAppButton from "@/components/WhatsAppButton";
 
 const Index = () => {
   return (
     <div className="min-h-screen">
       <Navbar />
+      <WhatsAppButton />
       <Hero />
       <Stats />
       <About />
