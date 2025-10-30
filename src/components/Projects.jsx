@@ -10,8 +10,8 @@ const Projects = () => {
       tags: ["React Native", "Node.js", "AI/ML"],
       image: "🎓",
       buttons: [
-        { label: "Play Store", variant: "default" as const },
-        { label: "Website", variant: "secondary" as const }
+        { label: "Play Store", variant: "default" },
+        { label: "Website", variant: "secondary" }
       ],
       gradient: "from-blue-600 to-indigo-600"
     },
@@ -22,7 +22,7 @@ const Projects = () => {
       tags: ["Next.js", "TypeScript", "PostgreSQL"],
       image: "💻",
       buttons: [
-        { label: "Website", variant: "secondary" as const }
+        { label: "Website", variant: "secondary" }
       ],
       gradient: "from-purple-600 to-blue-600"
     },
@@ -33,7 +33,7 @@ const Projects = () => {
       tags: ["PHP", "Laravel", "MySQL"],
       image: "💒",
       buttons: [
-        { label: "Website", variant: "secondary" as const }
+        { label: "Website", variant: "secondary" }
       ],
       gradient: "from-rose-600 to-pink-600"
     }
