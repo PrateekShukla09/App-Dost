@@ -50,7 +50,7 @@ const About = () => {
         className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-br from-[#6366F1] to-[#EC4899] rounded-full mix-blend-multiply filter blur-3xl opacity-10"
       ></motion.div>
       
-      <div className="container mx-auto px-4 relative">
+      <div className="container mx-auto pl-4 relative">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left Content */}
           <motion.div

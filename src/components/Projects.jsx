@@ -41,7 +41,7 @@ const Projects = () => {
 
   return (
     <section id="projects" className="py-24 bg-muted/30">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto pl-4">
         <div className="text-center mb-16 space-y-4">
           <h2 className="text-4xl md:text-5xl font-bold">
             Our <span className="bg-gradient-card bg-clip-text text-transparent">Featured Projects</span>

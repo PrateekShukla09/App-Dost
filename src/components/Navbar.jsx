@@ -14,18 +14,18 @@ const Navbar = () => {
     { label: "Portfolio", href: "/portfolio" },
     { label: "Careers", href: "/careers" },
     { label: "Blog", href: "/blog" },
-    { label: "Contact", href: "/contact" }
+    { label: "Contact", href: "/contact" },
   ];
 
   const isActive = (path) => location.pathname === path;
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 glass border-b border-border/50">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto pl-4">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center">
-            <h1 className="text-2xl md:text-3xl font-bold bg-gradient-primary bg-clip-text text-transparent">
+            <h1 class="text-2xl md:text-3xl font-bold bg-gradient-to-r from-[#0E44A1] to-[#0B2C69] bg-clip-text text-transparent">
               AppDost
             </h1>
           </Link>
@@ -46,7 +46,10 @@ const Navbar = () => {
               </Link>
             ))}
             <DarkModeToggle />
-            <Button size="sm" className="bg-gradient-primary hover:opacity-90 shadow-card border-0">
+            <Button
+              size="sm"
+              className="bg-gradient-primary hover:opacity-90 shadow-card border-0"
+            >
               Get Started
             </Button>
           </div>
@@ -54,10 +57,7 @@ const Navbar = () => {
           {/* Mobile Menu Button */}
           <div className="flex items-center gap-2 md:hidden">
             <DarkModeToggle />
-            <button
-              className="p-2"
-              onClick={() => setIsMenuOpen(!isMenuOpen)}
-            >
+            <button className="p-2" onClick={() => setIsMenuOpen(!isMenuOpen)}>
               {isMenuOpen ? (
                 <X className="h-6 w-6 text-foreground" />
               ) : (
@@ -85,7 +85,10 @@ const Navbar = () => {
                   {item.label}
                 </Link>
               ))}
-              <Button size="sm" className="bg-gradient-primary hover:opacity-90 w-full border-0">
+              <Button
+                size="sm"
+                className="bg-gradient-primary hover:opacity-90 w-full border-0"
+              >
                 Get Started
               </Button>
             </div>

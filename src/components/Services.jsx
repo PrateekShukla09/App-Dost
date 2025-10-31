@@ -102,7 +102,7 @@ const Services = () => {
       <div className="absolute top-0 left-0 w-96 h-96 bg-[#6366F1] rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-float"></div>
       <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#EC4899] rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-float-slow"></div>
       
-      <div className="container mx-auto px-4 relative">
+      <div className="container mx-auto pl-4 relative">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}

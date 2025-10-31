@@ -24,7 +24,7 @@ const Hero = () => {
         className="absolute top-40 right-20 w-96 h-96 bg-pink-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-float-slow"
       ></motion.div>
       
-      <div className="container relative mx-auto px-4 pt-32 pb-32">
+      <div className="container relative mx-auto pl-4 pt-32 pb-32">
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-8 items-center">
           {/* Left Content */}
           <motion.div 
